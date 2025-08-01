@@ -1,0 +1,24 @@
+Dict1 = {}
+print("1. Add Grade\n2. View Grades\n3. Average Grades\n4. Find Highest Grade\n5. Exit")
+ans=int(input("Choose an option(1-5): "))
+while ans!=5:
+    if ans==1:
+        name=input("Enter name: ")
+        number=int(input("Enter grade: "))
+        Dict1[name]=number
+        print("Grade added successfully!")
+    elif ans==2:
+        print("Grades:")
+        for x in Dict1:
+            print(x,":",Dict1[x])
+    elif ans==3:
+        print("Average Grade:")
+        print(sum(Dict1.values())/len(Dict1))
+    elif ans==4:
+        highest_value = max(Dict1.values())
+        print("Highest Grade:" + str(highest_value)) 
+    else:
+        print("Invalid option!")
+    print("1. Add Grade\n2. View Grades\n3. Average Grades\n4. Find Highest Grade\n5. Exit")
+    ans=int(input("Choose an option(1-5): "))
+print("Exited")
